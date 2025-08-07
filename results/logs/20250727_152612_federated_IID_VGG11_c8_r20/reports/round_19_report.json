@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6353820598006644,
+        "recall": 0.6224572823433686,
+        "f1-score": 0.6288532675709001,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5779610194902549,
+        "recall": 0.5391608391608391,
+        "f1-score": 0.5578871201157742,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.5880281690140845,
+        "recall": 0.525984251968504,
+        "f1-score": 0.5552784704904405,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.65625,
+        "recall": 0.65625,
+        "f1-score": 0.65625,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.24041811846689895,
+        "recall": 0.17875647668393782,
+        "f1-score": 0.2050520059435364,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.4107142857142857,
+        "recall": 0.36220472440944884,
+        "f1-score": 0.38493723849372385,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8176488738043813,
+        "recall": 0.907845152449469,
+        "f1-score": 0.8603896103896104,
+        "support": 2919
+    },
+    "accuracy": 0.6851542952460383,
+    "macro avg": {
+        "precision": 0.35694568420823364,
+        "recall": 0.34478715700141527,
+        "f1-score": 0.34987706481854414,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6681186915956284,
+        "recall": 0.6851542952460383,
+        "f1-score": 0.6751119617294694,
+        "support": 7194
+    }
+}

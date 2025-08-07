@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6606660666066607,
+        "recall": 0.597233523189585,
+        "f1-score": 0.6273504273504273,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5804597701149425,
+        "recall": 0.5650349650349651,
+        "f1-score": 0.5726435152374203,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.5660714285714286,
+        "recall": 0.49921259842519683,
+        "f1-score": 0.5305439330543933,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.698019801980198,
+        "recall": 0.6294642857142857,
+        "f1-score": 0.6619718309859154,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.2804878048780488,
+        "recall": 0.23834196891191708,
+        "f1-score": 0.257703081232493,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.42424242424242425,
+        "recall": 0.4409448818897638,
+        "f1-score": 0.43243243243243246,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8148148148148148,
+        "recall": 0.9119561493662213,
+        "f1-score": 0.8606530876172,
+        "support": 2919
+    },
+    "accuracy": 0.6882123992215735,
+    "macro avg": {
+        "precision": 0.36588746465531974,
+        "recall": 0.3529262156847213,
+        "f1-score": 0.3584816643554802,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.674836783508493,
+        "recall": 0.6882123992215735,
+        "f1-score": 0.6797319086466062,
+        "support": 7194
+    }
+}

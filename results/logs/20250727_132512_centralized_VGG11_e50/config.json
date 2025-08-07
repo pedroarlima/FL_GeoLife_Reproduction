@@ -1,0 +1,15 @@
+{ 
+    "type": "centralized",   
+    "device": "cpu",
+    "algorithm": "Centralized", 
+    "model": "VGG11",
+    "num_rounds": 50,
+    "num_clients": 0,
+    "data_distribution": "IID", 
+    "classes_per_client": "N/A",
+    "learning_rate": 0.001,
+    "batch_size": 6,
+    "local_epochs": "N/A",
+    "mu": "N/A" 
+}
+

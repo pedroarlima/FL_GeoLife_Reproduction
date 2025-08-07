@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6536536536536537,
+        "recall": 0.531326281529699,
+        "f1-score": 0.5861759425493717,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5041061276058117,
+        "recall": 0.558041958041958,
+        "f1-score": 0.5297046133421838,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.4358974358974359,
+        "recall": 0.5622047244094488,
+        "f1-score": 0.49105914718019256,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.4981132075471698,
+        "recall": 0.5892857142857143,
+        "f1-score": 0.5398773006134969,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.16666666666666666,
+        "recall": 0.007772020725388601,
+        "f1-score": 0.01485148514851485,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.3673469387755102,
+        "recall": 0.28346456692913385,
+        "f1-score": 0.32,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8430251032729583,
+        "recall": 0.9088729016786571,
+        "f1-score": 0.8747115067589846,
+        "support": 2919
+    },
+    "accuracy": 0.6622185154295246,
+    "macro avg": {
+        "precision": 0.3153462848562915,
+        "recall": 0.31281528796363633,
+        "f1-score": 0.3051254541447949,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6388571535452104,
+        "recall": 0.6622185154295246,
+        "f1-score": 0.6437629943152032,
+        "support": 7194
+    }
+}

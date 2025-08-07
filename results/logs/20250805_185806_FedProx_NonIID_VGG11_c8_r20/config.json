@@ -1,0 +1,24 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedProx",
+    "model": "VGG11",
+    "num_rounds": 20,
+    "num_clients": 8,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": 0.01,
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 1.7294278795076574e-209,
+        "client_1_vs_global_p_value": 1.3738423575125656e-206,
+        "client_2_vs_global_p_value": 7.338817471721412e-195,
+        "client_3_vs_global_p_value": 9.61854983035912e-208,
+        "client_4_vs_global_p_value": 8.72148794233288e-198,
+        "client_5_vs_global_p_value": 4.5633075519806894e-207,
+        "client_6_vs_global_p_value": 3.784927708397241e-203,
+        "client_7_vs_global_p_value": 4.5821436898946085e-180
+    }
+}

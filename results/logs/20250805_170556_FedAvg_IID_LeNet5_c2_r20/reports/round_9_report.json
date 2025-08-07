@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6184092940125112,
+        "recall": 0.5630593978844589,
+        "f1-score": 0.5894378194207837,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5223342939481268,
+        "recall": 0.506993006993007,
+        "f1-score": 0.5145493257629525,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.4248927038626609,
+        "recall": 0.6236220472440945,
+        "f1-score": 0.5054243777919593,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.4146341463414634,
+        "recall": 0.6450892857142857,
+        "f1-score": 0.5048034934497817,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.08333333333333333,
+        "recall": 0.0025906735751295338,
+        "f1-score": 0.005025125628140704,
+        "support": 386
+    },
+    "train": {
+        "precision": 1.0,
+        "recall": 0.015748031496062992,
+        "f1-score": 0.031007751937984496,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8610381077529566,
+        "recall": 0.8979102432339843,
+        "f1-score": 0.8790877075297668,
+        "support": 2919
+    },
+    "accuracy": 0.6569363358354184,
+    "macro avg": {
+        "precision": 0.3567856253864593,
+        "recall": 0.29591024419463846,
+        "f1-score": 0.27539414559285175,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6442956533776076,
+        "recall": 0.6569363358354184,
+        "f1-score": 0.6365381932361047,
+        "support": 7194
+    }
+}

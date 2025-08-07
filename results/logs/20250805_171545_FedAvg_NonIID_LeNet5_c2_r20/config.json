@@ -1,0 +1,18 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedAvg",
+    "model": "LeNet5",
+    "num_rounds": 20,
+    "num_clients": 2,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": "N/A",
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 5.9498908486063025e-201,
+        "client_1_vs_global_p_value": 1.7294278795076574e-209
+    }
+}

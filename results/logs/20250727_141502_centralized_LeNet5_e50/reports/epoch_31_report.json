@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.5833333333333334,
+        "recall": 0.5752644426362896,
+        "f1-score": 0.5792707906595657,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.4743801652892562,
+        "recall": 0.6020979020979021,
+        "f1-score": 0.5306625577812019,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.46176470588235297,
+        "recall": 0.494488188976378,
+        "f1-score": 0.47756653992395437,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.6163682864450127,
+        "recall": 0.5379464285714286,
+        "f1-score": 0.5744934445768772,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.4069767441860465,
+        "recall": 0.2755905511811024,
+        "f1-score": 0.3286384976525822,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.862986365147988,
+        "recall": 0.8890030832476875,
+        "f1-score": 0.8758015524805939,
+        "support": 2919
+    },
+    "accuracy": 0.660689463441757,
+    "macro avg": {
+        "precision": 0.3096190545712718,
+        "recall": 0.3067627815191626,
+        "f1-score": 0.3060393984613432,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6304388559871515,
+        "recall": 0.660689463441757,
+        "f1-score": 0.6435364048182663,
+        "support": 7194
+    }
+}

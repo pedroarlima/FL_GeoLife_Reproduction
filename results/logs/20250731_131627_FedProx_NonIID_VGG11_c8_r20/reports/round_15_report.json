@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.17391304347826086,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.2352941176470588,
+        "support": 11
+    },
+    "bike": {
+        "precision": 1.0,
+        "recall": 0.0008136696501220504,
+        "f1-score": 0.0016260162601626016,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.07142857142857142,
+        "recall": 0.2,
+        "f1-score": 0.10526315789473682,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.43755496921723835,
+        "recall": 0.6958041958041958,
+        "f1-score": 0.5372570194384448,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.6229116945107399,
+        "recall": 0.4110236220472441,
+        "f1-score": 0.49525616698292224,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.4138418079096045,
+        "recall": 0.6540178571428571,
+        "f1-score": 0.5069204152249135,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.20118343195266272,
+        "recall": 0.26424870466321243,
+        "f1-score": 0.2284434490481523,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.4016393442622951,
+        "recall": 0.3858267716535433,
+        "f1-score": 0.39357429718875503,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.82464,
+        "recall": 0.8828365878725591,
+        "f1-score": 0.8527465254798147,
+        "support": 2919
+    },
+    "accuracy": 0.595357242146233,
+    "macro avg": {
+        "precision": 0.3770102602508521,
+        "recall": 0.3507461611336453,
+        "f1-score": 0.30512556046954187,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6913696149192268,
+        "recall": 0.595357242146233,
+        "f1-score": 0.547999539876336,
+        "support": 7194
+    }
+}

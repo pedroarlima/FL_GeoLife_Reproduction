@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6520874751491054,
+        "recall": 0.5337672904800651,
+        "f1-score": 0.5870246085011186,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.4781906300484653,
+        "recall": 0.620979020979021,
+        "f1-score": 0.5403103133556435,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.4655436447166922,
+        "recall": 0.47874015748031495,
+        "f1-score": 0.4720496894409938,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.5756880733944955,
+        "recall": 0.5602678571428571,
+        "f1-score": 0.5678733031674208,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.3577981651376147,
+        "recall": 0.30708661417322836,
+        "f1-score": 0.3305084745762712,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8448771145866582,
+        "recall": 0.9068174032202809,
+        "f1-score": 0.8747521480502313,
+        "support": 2919
+    },
+    "accuracy": 0.6651376146788991,
+    "macro avg": {
+        "precision": 0.3067441002757301,
+        "recall": 0.30978712213416065,
+        "f1-score": 0.3065925942810617,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6325261667576205,
+        "recall": 0.6651376146788991,
+        "f1-score": 0.6454867780081027,
+        "support": 7194
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "type": "centralized",
+    "device": "cpu",
+    "algorithm": "Centralized",
+    "model": "MobileNet",
+    "num_rounds": 50,
+    "num_clients": 0,
+    "data_distribution": "Centralized",
+    "classes_per_client": "N/A",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": "N/A",
+    "mu": "N/A"
+}

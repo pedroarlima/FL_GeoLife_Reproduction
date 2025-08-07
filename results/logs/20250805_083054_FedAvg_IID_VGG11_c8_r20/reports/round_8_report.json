@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6314410480349345,
+        "recall": 0.5882831570382425,
+        "f1-score": 0.6090985678180287,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5447443181818182,
+        "recall": 0.5363636363636364,
+        "f1-score": 0.5405214940098662,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.46551724137931033,
+        "recall": 0.5952755905511811,
+        "f1-score": 0.5224602626123013,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.6801075268817204,
+        "recall": 0.5647321428571429,
+        "f1-score": 0.6170731707317073,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.1694915254237288,
+        "recall": 0.05181347150259067,
+        "f1-score": 0.07936507936507936,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.19047619047619047,
+        "recall": 0.031496062992125984,
+        "f1-score": 0.05405405405405405,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8098251959011453,
+        "recall": 0.9205207262761219,
+        "f1-score": 0.8616321949655283,
+        "support": 2919
+    },
+    "accuracy": 0.6716708368084515,
+    "macro avg": {
+        "precision": 0.31741845875262253,
+        "recall": 0.2989531625073674,
+        "f1-score": 0.2985640748687786,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6406465103132174,
+        "recall": 0.6716708368084515,
+        "f1-score": 0.6508678184783494,
+        "support": 7194
+    }
+}

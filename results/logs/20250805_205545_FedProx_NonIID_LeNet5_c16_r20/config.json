@@ -1,0 +1,32 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedProx",
+    "model": "LeNet5",
+    "num_rounds": 20,
+    "num_clients": 16,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": 0.01,
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 5.9498908486063025e-201,
+        "client_1_vs_global_p_value": 9.1993657696256e-208,
+        "client_2_vs_global_p_value": 1.7294278795076574e-209,
+        "client_3_vs_global_p_value": 9.82579095354218e-192,
+        "client_4_vs_global_p_value": 1.4152343983265369e-198,
+        "client_5_vs_global_p_value": 9.1993657696256e-208,
+        "client_6_vs_global_p_value": 5.851180072300161e-131,
+        "client_7_vs_global_p_value": 8.800634227747944e-208,
+        "client_8_vs_global_p_value": 1.973781462627667e-199,
+        "client_9_vs_global_p_value": 8.552716057181755e-174,
+        "client_10_vs_global_p_value": 9.1993657696256e-208,
+        "client_11_vs_global_p_value": 2.024970003403885e-209,
+        "client_12_vs_global_p_value": 5.669639153975605e-195,
+        "client_13_vs_global_p_value": 2.0625139381570717e-209,
+        "client_14_vs_global_p_value": 8.800634227747944e-208,
+        "client_15_vs_global_p_value": 8.72148794233288e-198
+    }
+}

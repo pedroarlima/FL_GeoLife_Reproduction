@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.5876897133220911,
+        "recall": 0.5671277461350691,
+        "f1-score": 0.5772256728778468,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5097276264591439,
+        "recall": 0.5496503496503496,
+        "f1-score": 0.5289367429340511,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.5443786982248521,
+        "recall": 0.5795275590551181,
+        "f1-score": 0.5614035087719299,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.7066666666666667,
+        "recall": 0.4732142857142857,
+        "f1-score": 0.5668449197860962,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.25,
+        "recall": 0.10880829015544041,
+        "f1-score": 0.15162454873646208,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.4,
+        "recall": 0.23622047244094488,
+        "f1-score": 0.297029702970297,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8022790267939637,
+        "recall": 0.8924289140116478,
+        "f1-score": 0.8449562114823225,
+        "support": 2919
+    },
+    "accuracy": 0.658882402001668,
+    "macro avg": {
+        "precision": 0.34552197558788333,
+        "recall": 0.309725237923896,
+        "f1-score": 0.3207292097780914,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6397832614345919,
+        "recall": 0.658882402001668,
+        "f1-score": 0.6448296741594822,
+        "support": 7194
+    }
+}

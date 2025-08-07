@@ -1,0 +1,24 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedProx",
+    "model": "MobileNet",
+    "num_rounds": 20,
+    "num_clients": 8,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": 0.01,
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 1.973781462627667e-199,
+        "client_1_vs_global_p_value": 7.8959393834800195e-202,
+        "client_2_vs_global_p_value": 1.2370264313079642e-208,
+        "client_3_vs_global_p_value": 4.4897124021599165e-203,
+        "client_4_vs_global_p_value": 4.119836423600942e-205,
+        "client_5_vs_global_p_value": 8.72148794233288e-198,
+        "client_6_vs_global_p_value": 1.3738423575125656e-206,
+        "client_7_vs_global_p_value": 1.7274972869816086e-209
+    }
+}

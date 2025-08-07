@@ -1,0 +1,14 @@
+{
+    "type": "federated",   
+    "device": "cpu",
+    "algorithm": "FedAvg", 
+    "model": "LeNet5",
+    "num_rounds": 20,
+    "num_clients": 8,
+    "data_distribution": "IID", 
+    "classes_per_client": "N/A",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": "N/A"
+}

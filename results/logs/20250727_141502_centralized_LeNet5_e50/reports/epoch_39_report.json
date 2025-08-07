@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.7279236276849642,
+        "recall": 0.4963384865744508,
+        "f1-score": 0.5902273826802128,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.512856150104239,
+        "recall": 0.5160839160839161,
+        "f1-score": 0.5144649703729522,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.40480961923847697,
+        "recall": 0.6362204724409449,
+        "f1-score": 0.4947948560930802,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.5995370370370371,
+        "recall": 0.578125,
+        "f1-score": 0.5886363636363636,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.2018348623853211,
+        "recall": 0.05699481865284974,
+        "f1-score": 0.08888888888888889,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.3805309734513274,
+        "recall": 0.33858267716535434,
+        "f1-score": 0.3583333333333333,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8217457886676875,
+        "recall": 0.9191503939705379,
+        "f1-score": 0.8677231565329884,
+        "support": 2919
+    },
+    "accuracy": 0.6615234917987212,
+    "macro avg": {
+        "precision": 0.3317489144153685,
+        "recall": 0.32195416044436853,
+        "f1-score": 0.3184608137761655,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6503420602603476,
+        "recall": 0.6615234917987212,
+        "f1-score": 0.6466057164080814,
+        "support": 7194
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedAvg",
+    "model": "VGG11",
+    "num_rounds": 20,
+    "num_clients": 4,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": "N/A",
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 4.5633075519806894e-207,
+        "client_1_vs_global_p_value": 1.1990810956842578e-208,
+        "client_2_vs_global_p_value": 4.5821436898946085e-180,
+        "client_3_vs_global_p_value": 5.851180072300161e-131
+    }
+}

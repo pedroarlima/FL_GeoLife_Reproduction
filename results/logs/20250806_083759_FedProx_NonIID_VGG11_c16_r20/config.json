@@ -1,0 +1,32 @@
+{
+    "type": "federated",
+    "device": "cpu",
+    "algorithm": "FedProx",
+    "model": "VGG11",
+    "num_rounds": 20,
+    "num_clients": 16,
+    "data_distribution": "NonIID",
+    "classes_per_client": 2,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "local_epochs": 5,
+    "mu": 0.01,
+    "statistical_validation_p_values": {
+        "client_0_vs_global_p_value": 9.574522602297032e-196,
+        "client_1_vs_global_p_value": 1.276489387173563e-208,
+        "client_2_vs_global_p_value": 7.956871550377365e-209,
+        "client_3_vs_global_p_value": 7.956871550377365e-209,
+        "client_4_vs_global_p_value": 7.53396371579453e-209,
+        "client_5_vs_global_p_value": 9.574522602297032e-196,
+        "client_6_vs_global_p_value": 7.741569760219148e-209,
+        "client_7_vs_global_p_value": 6.187144898727393e-171,
+        "client_8_vs_global_p_value": 1.725997509802954e-209,
+        "client_9_vs_global_p_value": 7.338817471721412e-195,
+        "client_10_vs_global_p_value": 2.024970003403885e-209,
+        "client_11_vs_global_p_value": 1.3189836464001355e-204,
+        "client_12_vs_global_p_value": 5.313649373663403e-164,
+        "client_13_vs_global_p_value": 3.975220421736682e-208,
+        "client_14_vs_global_p_value": 4.5821436898946085e-180,
+        "client_15_vs_global_p_value": 6.187144898727393e-171
+    }
+}

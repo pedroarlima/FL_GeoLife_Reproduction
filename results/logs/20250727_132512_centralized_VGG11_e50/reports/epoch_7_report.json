@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.7065677966101694,
+        "recall": 0.5427176566314077,
+        "f1-score": 0.6138978370915784,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5065326633165829,
+        "recall": 0.7048951048951049,
+        "f1-score": 0.5894736842105263,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.5698412698412698,
+        "recall": 0.5653543307086614,
+        "f1-score": 0.567588932806324,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.7738095238095238,
+        "recall": 0.5803571428571429,
+        "f1-score": 0.6632653061224489,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.5,
+        "recall": 0.0025906735751295338,
+        "f1-score": 0.005154639175257732,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.58,
+        "recall": 0.2283464566929134,
+        "f1-score": 0.327683615819209,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8281924737816163,
+        "recall": 0.9198355601233299,
+        "f1-score": 0.8716117513390683,
+        "support": 2919
+    },
+    "accuracy": 0.6962746733388935,
+    "macro avg": {
+        "precision": 0.4059039752144693,
+        "recall": 0.32219062958942635,
+        "f1-score": 0.3307887060513103,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6929918313262472,
+        "recall": 0.6962746733388935,
+        "f1-score": 0.673176237388227,
+        "support": 7194
+    }
+}

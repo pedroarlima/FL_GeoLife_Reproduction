@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.36363636363636365,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.36363636363636365,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6061320754716981,
+        "recall": 0.6273393002441009,
+        "f1-score": 0.6165533786485405,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5979754157628344,
+        "recall": 0.5783216783216784,
+        "f1-score": 0.5879843583362958,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.6319018404907976,
+        "recall": 0.48661417322834644,
+        "f1-score": 0.5498220640569395,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.7125,
+        "recall": 0.6361607142857143,
+        "f1-score": 0.6721698113207547,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.26107226107226106,
+        "recall": 0.29015544041450775,
+        "f1-score": 0.27484662576687113,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.45794392523364486,
+        "recall": 0.3858267716535433,
+        "f1-score": 0.4188034188034188,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8319870759289176,
+        "recall": 0.882151421719767,
+        "f1-score": 0.8563352178250748,
+        "support": 2919
+    },
+    "accuracy": 0.6855713094245204,
+    "macro avg": {
+        "precision": 0.4057408143269562,
+        "recall": 0.3863823512276383,
+        "f1-score": 0.39455920349038714,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6827914762193916,
+        "recall": 0.6855713094245204,
+        "f1-score": 0.6827567630655065,
+        "support": 7194
+    }
+}

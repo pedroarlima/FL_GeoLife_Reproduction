@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.31684491978609625,
+        "recall": 0.7464566929133858,
+        "f1-score": 0.4448615673392773,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.12871287128712872,
+        "recall": 0.10103626943005181,
+        "f1-score": 0.11320754716981132,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.5290083410565338,
+        "recall": 0.9777321000342583,
+        "f1-score": 0.6865528025018041,
+        "support": 2919
+    },
+    "accuracy": 0.46802891298304145,
+    "macro avg": {
+        "precision": 0.08859692110270534,
+        "recall": 0.1659295511252451,
+        "f1-score": 0.11314744700099023,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.2495211342681436,
+        "recall": 0.46802891298304145,
+        "f1-score": 0.32391337767177564,
+        "support": 7194
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6236469608659451,
+        "recall": 0.6094385679414158,
+        "f1-score": 0.6164609053497943,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5330578512396694,
+        "recall": 0.5412587412587413,
+        "f1-score": 0.5371269951422623,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.4673157162726008,
+        "recall": 0.5291338582677165,
+        "f1-score": 0.49630723781388475,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.5431372549019607,
+        "recall": 0.6183035714285714,
+        "f1-score": 0.5782881002087682,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.25,
+        "recall": 0.12694300518134716,
+        "f1-score": 0.16838487972508592,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.359375,
+        "recall": 0.36220472440944884,
+        "f1-score": 0.36078431372549025,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8621151271753681,
+        "recall": 0.882494004796163,
+        "f1-score": 0.872185542576604,
+        "support": 2919
+    },
+    "accuracy": 0.6681957186544343,
+    "macro avg": {
+        "precision": 0.3307861736777768,
+        "recall": 0.33361604302576403,
+        "f1-score": 0.32995799768562634,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6571393513248615,
+        "recall": 0.6681957186544343,
+        "f1-score": 0.6612004435407013,
+        "support": 7194
+    }
+}

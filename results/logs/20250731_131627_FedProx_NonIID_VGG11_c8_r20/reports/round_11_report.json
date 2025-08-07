@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.18518518518518517,
+        "recall": 0.45454545454545453,
+        "f1-score": 0.2631578947368421,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.09090909090909091,
+        "recall": 0.2,
+        "f1-score": 0.12500000000000003,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.396831245394252,
+        "recall": 0.7531468531468531,
+        "f1-score": 0.5197876447876447,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.6740506329113924,
+        "recall": 0.3354330708661417,
+        "f1-score": 0.4479495268138801,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.44769230769230767,
+        "recall": 0.6495535714285714,
+        "f1-score": 0.5300546448087432,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.18724279835390947,
+        "recall": 0.23575129533678757,
+        "f1-score": 0.20871559633027523,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.41346153846153844,
+        "recall": 0.33858267716535434,
+        "f1-score": 0.3722943722943723,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8624393624393625,
+        "recall": 0.8526892771497088,
+        "f1-score": 0.8575366063738157,
+        "support": 2919
+    },
+    "accuracy": 0.5852098971365026,
+    "macro avg": {
+        "precision": 0.29616474194063985,
+        "recall": 0.3472456545126246,
+        "f1-score": 0.30222693510414306,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.5338885743202634,
+        "recall": 0.5852098971365026,
+        "f1-score": 0.542079991487296,
+        "support": 7194
+    }
+}

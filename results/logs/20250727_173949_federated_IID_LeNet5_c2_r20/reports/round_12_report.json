@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.7017341040462428,
+        "recall": 0.49389747762408465,
+        "f1-score": 0.5797516714422158,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5182529335071708,
+        "recall": 0.5559440559440559,
+        "f1-score": 0.5364372469635627,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.40194174757281553,
+        "recall": 0.6519685039370079,
+        "f1-score": 0.4972972972972974,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.5206073752711496,
+        "recall": 0.5357142857142857,
+        "f1-score": 0.528052805280528,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.21428571428571427,
+        "recall": 0.015544041450777202,
+        "f1-score": 0.02898550724637681,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.14285714285714285,
+        "recall": 0.007874015748031496,
+        "f1-score": 0.01492537313432836,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8222698072805139,
+        "recall": 0.920863309352518,
+        "f1-score": 0.8687782805429864,
+        "support": 2919
+    },
+    "accuracy": 0.6604114539894357,
+    "macro avg": {
+        "precision": 0.30199534771097725,
+        "recall": 0.2892550627064328,
+        "f1-score": 0.27765710744611777,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6384571494199698,
+        "recall": 0.6604114539894357,
+        "f1-score": 0.6367833245760324,
+        "support": 7194
+    }
+}

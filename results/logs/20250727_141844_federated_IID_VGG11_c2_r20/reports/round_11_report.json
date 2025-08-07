@@ -1,0 +1,81 @@
+{
+    "airplane": {
+        "precision": 0.36363636363636365,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.36363636363636365,
+        "support": 11
+    },
+    "bike": {
+        "precision": 0.6927710843373494,
+        "recall": 0.5614320585842149,
+        "f1-score": 0.6202247191011235,
+        "support": 1229
+    },
+    "boat": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5
+    },
+    "bus": {
+        "precision": 0.5671162491971741,
+        "recall": 0.6174825174825175,
+        "f1-score": 0.5912286575159023,
+        "support": 1430
+    },
+    "car": {
+        "precision": 0.5578635014836796,
+        "recall": 0.5921259842519685,
+        "f1-score": 0.5744843391902216,
+        "support": 635
+    },
+    "motorcycle": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "run": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+    },
+    "subway": {
+        "precision": 0.687192118226601,
+        "recall": 0.6227678571428571,
+        "f1-score": 0.6533957845433255,
+        "support": 448
+    },
+    "taxi": {
+        "precision": 0.33079847908745247,
+        "recall": 0.22538860103626943,
+        "f1-score": 0.26810477657935283,
+        "support": 386
+    },
+    "train": {
+        "precision": 0.49473684210526314,
+        "recall": 0.3700787401574803,
+        "f1-score": 0.42342342342342343,
+        "support": 127
+    },
+    "walk": {
+        "precision": 0.8236215538847118,
+        "recall": 0.9006509078451524,
+        "f1-score": 0.8604156439207986,
+        "support": 2919
+    },
+    "accuracy": 0.6943286071726439,
+    "macro avg": {
+        "precision": 0.41070329017805407,
+        "recall": 0.38668754819425677,
+        "f1-score": 0.39590124617368283,
+        "support": 7194
+    },
+    "weighted avg": {
+        "precision": 0.6843436751563544,
+        "recall": 0.6943286071726439,
+        "f1-score": 0.6864120809040086,
+        "support": 7194
+    }
+}
